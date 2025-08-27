@@ -1,8 +1,82 @@
-# React + Vite
+**🎓 Student Enrollment System 2024**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Student Enrollment System built to simplify the process of managing enrollment of core subjects, staff assignment, and student enrollment. This project enables students to log in, view available Subjects and staffs, and enroll, while staff can manage courses and student limits.
 
-Currently, two official plugins are available:
+**🚀 Features**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Student login and enrollment for electives
+
+Staff login and subject management
+
+Limit enforcement for students per staff/course
+
+Each student can enroll in only one staff per subject
+
+Secure authentication for students and staff
+
+Data validation and error handling
+
+Coud Deployment using AWS
+
+**📂 Project Structure**
+2024Enrollment/
+│── src/              # Java source code files
+│── web/              # Web resources (if applicable)
+│── db/               # Database files/scripts (if used)
+│── README.md         # Project documentation
+│── LICENSE           # License file (optional)
+
+**⚙️ Installation & Setup**
+Prerequisites
+
+Java JDK 8+
+
+NetBeans / Eclipse / IntelliJ (or any Java IDE)
+
+MySQL
+
+Steps,
+
+Clone the repository
+
+git clone https://github.com/Divakar-2005-02-02/2024Enrollment.git
+cd 2024Enrollment
+
+
+Open the project in your IDE (NetBeans/IntelliJ/Eclipse).
+
+**Configure database (if required):**
+
+Import the SQL schema from db/ folder.
+
+Update DB credentials in the configuration file.
+
+Run the project from the IDE.
+
+**🖥️ Usage**
+
+Students
+
+Log in using credentials.
+
+View available Subjects and staff.
+
+Enroll in one staff per subject.
+
+Staff
+
+Log in using credentials.
+
+Manage Subjects and set student limits.
+
+Approve or reject student enrollment.
+
+**🔧 Technologies Used**
+
+Java (Core logic)
+
+React JS,SpringBoot(Java)
+
+MySQL (for database)
+
+Cloud AWS
