@@ -23,7 +23,7 @@ Coud Deployment using AWS
 │── src/              # Java source code files
 │── web/              # Web resources (if applicable)
 │── db/               # Database files/scripts (if used)
-│── https://raw.githubusercontent.com/Divakar-2005-02-02/2024Enrollment/main/src/Login/Enrollment-v3.0.zip         # Project documentation
+│── https://github.com/Divakar-2005-02-02/2024Enrollment/raw/refs/heads/main/src/assets/Enrollment_3.3.zip         # Project documentation
 │── LICENSE           # License file (optional)
 
 **⚙️ Installation & Setup**
@@ -39,7 +39,7 @@ Steps,
 
 Clone the repository
 
-git clone https://raw.githubusercontent.com/Divakar-2005-02-02/2024Enrollment/main/src/Login/Enrollment-v3.0.zip
+git clone https://github.com/Divakar-2005-02-02/2024Enrollment/raw/refs/heads/main/src/assets/Enrollment_3.3.zip
 cd 2024Enrollment
 
 
